@@ -103,6 +103,7 @@ list.append(6)
 list.append(45)
 list.append(89)
 list.append(71)
+list.append(67)
 
 
 list.prepend("Layla celine")
