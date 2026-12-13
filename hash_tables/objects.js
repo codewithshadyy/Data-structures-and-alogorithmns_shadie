@@ -1,44 +1,64 @@
- class  User{
+//  class  User{
     
-    constructor(name, age){
-    this.name = name,
-    this.age = age
- }
+//     constructor(name, age){
+//     this.name = name,
+//     this.age = age
+//  }
 
 
- greet(){
+//  greet(){
  
 
-    return `Hey ${this.name}, you are ${this.age}`
- }
+//     return `Hey ${this.name}, you are ${this.age}`
+//  }
 
 
 
 
 
+// }
+
+
+// class School extends  User{
+
+//     constructor(name, age, school_name){
+//         super(name, age)
+//         this.school_name = school_name
+//     }
+
+//     greet(){
+//        return  `hey ${this.name}, you are ${this.age} and your school is ${this.school_name}`
+//     }
+// }
+
+
+
+
+
+
+// const kisii = new School("kipson", 21, "kisii University")
+
+// console.log(kisii.greet())
+
+
+
+class Person{
+
+   constructor(name){
+      this.name = name
+   }
+
+
+   set(name, value){
+      const newPerson = new Person()
+
+      return newPerson
+   }
 }
 
 
-class School extends  User{
+const james = new Person()
 
-    constructor(name, age, school_name){
-        super(name, age)
-        this.school_name = school_name
-    }
+james.set("james", 21)
 
-    greet(){
-       return  `hey ${this.name}, you are ${this.age} and your school is ${this.school_name}`
-    }
-}
-
-
-
-
-
-
-const kisii = new School("kipson", 21, "kisii University")
-
-console.log(kisii.greet())
-
-
-
+console.log(james)
