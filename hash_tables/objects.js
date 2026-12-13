@@ -42,23 +42,23 @@
 
 
 
-class Person{
+// class Person{
 
-   constructor(name){
-      this.name = name
-   }
-
-
-   set(name, value){
-      const newPerson = new Person()
-
-      return newPerson
-   }
-}
+//    constructor(name){
+//       this.name = name
+//    }
 
 
-const james = new Person()
+//    set(name, value){
+//       const newPerson = new Person()
 
-james.set("james", 21)
+//       return newPerson
+//    }
+// }
 
-console.log(james)
+
+// const james = new Person()
+
+// james.set("james", 21)
+
+// console.log(james)
