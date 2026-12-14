@@ -69,3 +69,17 @@
 // students.set("name", "shadarck")
 
 // console.log(students)
+
+// const names = new Set()
+
+
+
+
+// names.add("josh")
+// names.add("kim")
+// names.add("moses")
+// names.add("shee")
+// // sets can detect duplicates
+// names.add("shee")
+
+// console.log(names)
