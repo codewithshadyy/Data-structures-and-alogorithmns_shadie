@@ -105,6 +105,16 @@ class Product{
         return this.products.set(name, newProduct)
     }
 
+    search(name){
+        const search_product =  new Product(name)
+
+        if(!search_product){
+            return `Ooops!! can find ${search_product}`
+        }
+
+        return `Found ${this.search_product} and it's price is ${this.search_product}`
+    }
+
     
 }
 
@@ -116,5 +126,8 @@ map.add('Bread', 50)
 map.add('milk', 100)
 map.add('sugar', 71)
 
+
+
+console.log(map.search("Eggs"))
 
 console.log(map.products)
