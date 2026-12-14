@@ -87,47 +87,47 @@
 
 
 
-class Product{
+// class Product{
 
-    constructor(product, price){
-        this.product= product
-        this.price = price
-        this.products = new Map()
+//     constructor(product, price){
+//         this.product= product
+//         this.price = price
+//         this.products = new Map()
         
-    }
+//     }
 
    
 
 
-    add(name, value){
-        const newProduct = new Product(name, value)
+//     add(name, value){
+//         const newProduct = new Product(name, value)
 
-        return this.products.set(name, newProduct)
-    }
+//         return this.products.set(name, newProduct)
+//     }
 
-    search(name){
-        const search_product =  new Product(name)
+//     search(name){
+//         const search_product =  new Product(name)
 
-        if(!search_product){
-            return `Ooops!! can find ${search_product}`
-        }
+//         if(!search_product){
+//             return `Ooops!! can find ${search_product}`
+//         }
 
-        return `Found ${this.search_product} and it's price is ${this.search_product}`
-    }
+//         return `Found ${this.search_product} and it's price is ${this.search_product}`
+//     }
 
     
-}
+// }
 
 
-const map = new Product()
+// const map = new Product()
 
-map.add("Eggs", 21)
-map.add('Bread', 50)
-map.add('milk', 100)
-map.add('sugar', 71)
+// map.add("Eggs", 21)
+// map.add('Bread', 50)
+// map.add('milk', 100)
+// map.add('sugar', 71)
 
 
 
-console.log(map.search("Eggs"))
+// console.log(map.search("Eggs"))
 
-console.log(map.products)
+// console.log(map.products)
