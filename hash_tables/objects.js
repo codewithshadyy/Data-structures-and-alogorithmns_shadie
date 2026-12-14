@@ -83,3 +83,33 @@
 // names.add("shee")
 
 // console.log(names)
+
+
+
+
+class User{
+
+    constructor(name, value){
+        this.name = name
+        this.value = value
+        this.users = new Map()
+        
+    }
+
+   
+
+
+    add(name, value){
+        const user = new User(name, value)
+
+        return this.users.set(name, user)
+    }
+}
+
+
+const map = new User()
+
+map.add("names", "shadrack")
+
+
+console.log(map.users)
