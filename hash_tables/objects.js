@@ -87,12 +87,12 @@
 
 
 
-class User{
+class Product{
 
-    constructor(name, value){
-        this.name = name
-        this.value = value
-        this.users = new Map()
+    constructor(product, price){
+        this.product= product
+        this.price = price
+        this.products = new Map()
         
     }
 
@@ -100,16 +100,21 @@ class User{
 
 
     add(name, value){
-        const user = new User(name, value)
+        const newProduct = new Product(name, value)
 
-        return this.users.set(name, user)
+        return this.products.set(name, newProduct)
     }
+
+    
 }
 
 
-const map = new User()
+const map = new Product()
 
-map.add("names", "shadrack")
+map.add("Eggs", 21)
+map.add('Bread', 50)
+map.add('milk', 100)
+map.add('sugar', 71)
 
 
-console.log(map.users)
+console.log(map.products)
