@@ -62,3 +62,10 @@
 // james.set("james", 21)
 
 // console.log(james)
+
+
+// const students = new Map()
+
+// students.set("name", "shadarck")
+
+// console.log(students)
